@@ -6,8 +6,8 @@ LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := EXECUTABLES
 LOCAL_CHECK_ELF_FILES := false
 LOCAL_SRC_FILES := prebuilts/bin/ndk_translation_program_runner_binfmt_misc_arm64
-LOCAL_POST_INSTALL_CMD := mkdir -p $(TARGET_OUT)/bin/arm64; \
-						  rsync -av -l $(LOCAL_PATH)/prebuilts/bin/arm64 $(TARGET_OUT)/bin; \
+LOCAL_POST_INSTALL_CMD := mkdir -p $(TARGET_OUT)/bin/berberis/arm64; \
+						  rsync -av -l $(LOCAL_PATH)/prebuilts/bin/berberis/arm64 $(TARGET_OUT)/bin/berberis; \
 						  mkdir -p $(TARGET_OUT)/lib64/arm64; \
 						  rsync -av -l $(LOCAL_PATH)/prebuilts/lib64/* $(TARGET_OUT)/lib64
 include $(BUILD_PREBUILT)
